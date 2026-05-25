@@ -1,0 +1,22 @@
+/* Sequoia Sequoia Monochrome Light for Logseq */
+:root {
+  --ls-primary-background-color: #edeef2;
+  --ls-primary-text-color: #282930;
+  --ls-secondary-background-color: #e2e3e8;
+  --ls-secondary-text-color: #42434e;
+  --ls-link-text-color: #525666;
+  --ls-link-text-hover-color: #454752;
+  --ls-border-color: #42434e40;
+  --ls-icon-color: #42434e;
+  --ls-selection-background-color: #817c9c38;
+  --ls-block-bullet-color: #454752;
+  --ls-page-checkbox-color: #454752;
+  --ls-focus-ring-color: #45475277;
+  --ls-code-block-background-color: #e2e3e8;
+  --ls-page-title-color: #282930;
+  --ls-h2-color: #5f6370;
+  --ls-h3-color: #2e3038;
+  --ct-background: #edeef2;
+  --ct-page-font-color: #282930;
+
+}

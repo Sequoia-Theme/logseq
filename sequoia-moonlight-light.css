@@ -1,0 +1,22 @@
+/* Sequoia Sequoia Moonlight Light for Logseq */
+:root {
+  --ls-primary-background-color: #edeef2;
+  --ls-primary-text-color: #282930;
+  --ls-secondary-background-color: #e2e3e8;
+  --ls-secondary-text-color: #42434e;
+  --ls-link-text-color: #c94da8;
+  --ls-link-text-hover-color: #d9884a;
+  --ls-border-color: #42434e40;
+  --ls-icon-color: #42434e;
+  --ls-selection-background-color: #817c9c38;
+  --ls-block-bullet-color: #d9884a;
+  --ls-page-checkbox-color: #d9884a;
+  --ls-focus-ring-color: #d9884a77;
+  --ls-code-block-background-color: #e2e3e8;
+  --ls-page-title-color: #282930;
+  --ls-h2-color: #9a5fd9;
+  --ls-h3-color: #4a85d4;
+  --ct-background: #edeef2;
+  --ct-page-font-color: #282930;
+
+}

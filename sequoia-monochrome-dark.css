@@ -1,0 +1,22 @@
+/* Sequoia Sequoia Monochrome Dark for Logseq */
+:root {
+  --ls-primary-background-color: #0f1014;
+  --ls-primary-text-color: #868690;
+  --ls-secondary-background-color: #111216;
+  --ls-secondary-text-color: #575861;
+  --ls-link-text-color: #999eb2;
+  --ls-link-text-hover-color: #b6bac8;
+  --ls-border-color: #57586140;
+  --ls-icon-color: #575861;
+  --ls-selection-background-color: #817c9c26;
+  --ls-block-bullet-color: #b6bac8;
+  --ls-page-checkbox-color: #b6bac8;
+  --ls-focus-ring-color: #b6bac877;
+  --ls-code-block-background-color: #111216;
+  --ls-page-title-color: #868690;
+  --ls-h2-color: #7c829d;
+  --ls-h3-color: #626983;
+  --ct-background: #0f1014;
+  --ct-page-font-color: #868690;
+
+}
